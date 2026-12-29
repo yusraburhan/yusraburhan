@@ -50,6 +50,29 @@
 - Data Analysis
 - Software Development
 
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yusraburhan&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yusraburhan&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yusraburhan&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
+
+
 ### 🌐 Connect With Me
 
 - GitHub: [@yusraburhan](https://github.com/yusraburhan)
