@@ -73,6 +73,29 @@
 </p>
 
 
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Student Assignment Chatbot
+An AI-powered chatbot designed to help students with assignment-related questions and academic guidance.
+
+### 🐍 Python Learning Projects
+A collection of Python programming exercises and practical projects as I improve my programming skills.
+
+### ⚡ AI Automation Projects
+Exploring AI-powered automation workflows to solve real-world problems.
+
+---
+
+## 🎯 My Mission
+
+To build intelligent solutions using Artificial Intelligence, Python, and modern technologies.
+
+**Learning Today, Building Tomorrow! 🚀**
+
+
 ### 🌐 Connect With Me
 
 - GitHub: [@yusraburhan](https://github.com/yusraburhan)
