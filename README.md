@@ -9,6 +9,12 @@
 
 ---
 
+
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Aspiring+AI+Developer;Computer+Science+Student;Python+Programming+Learner;Exploring+Artificial+Intelligence" />
+</p>
+
 ### 👩‍💻 About Me
 
 - 🎓 BS Computer Science Student
