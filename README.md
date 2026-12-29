@@ -25,12 +25,23 @@
 - 🌱 Focused on building practical projects
 - 🎯 My goal is to become an AI Engineer
 
+
+
 ### 🛠️ Technologies & Tools
 
-- **Languages:** Python, C++, SQL
-- **AI & Data:** Artificial Intelligence, Machine Learning, Data Analytics
-- **Tools:** Git, GitHub, VS Code
-- **Currently Exploring:** AI Agents, Automation, RAG
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,html,css,git,github,vscode" />
+</p>
+
+### 🤖 AI & Data Skills
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-Learning-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Machine_Learning-Exploring-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Data_Analytics-Learning-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_Automation-Exploring-orange?style=for-the-badge" />
+</p>
+
 
 ### 📚 Currently Learning
 
