@@ -102,12 +102,25 @@ To build intelligent solutions using Artificial Intelligence, Python, and modern
 **Learning Today, Building Tomorrow! 🚀**
 
 
-### 🌐 Connect With Me
-
-- GitHub: [@yusraburhan](https://github.com/yusraburhan)
 
 ---
 
+## 🤝 Connect With Me
+
 <p align="center">
-  <b>Learning Every Day | Building the Future with AI 🚀</b>
+  <a href="https://github.com/yusraburhan">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/yusra-burhan-899044438">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
+
+<p align="center">
+  💬 Always open to learning, collaboration and new opportunities!
+</p>
+
+
+---
+
